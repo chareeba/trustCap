@@ -113,9 +113,13 @@ body {
     
     height:30px;
     width:150px;
-    border:2px solid var(--light-blue) ;
+        border:2px solid var(--light-blue) ;
     border-radius: 15px;
     padding-left:6px;
+    /* background-color:var(--pink) ; */
+   
+
+    
 }
 .mt-100{
          margin-top: 100px !important;
