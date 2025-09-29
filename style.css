@@ -134,10 +134,10 @@ body {
    flex-direction: column;
 }
 
-.item:nth-child(1),
-.item:nth-child(2),
-.item:nth-child(3),
-.item:nth-child(4){
+.items:nth-child(1),
+.items:nth-child(2),
+.items:nth-child(3),
+.items:nth-child(4){
     width:550px;
     flex-grow: 1;
     justify-self: center;
